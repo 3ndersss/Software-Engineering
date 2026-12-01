@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\bin\Debug\net8.0\Lab5_Methods.exe
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\bin\Debug\net8.0\Lab5_Methods.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\bin\Debug\net8.0\Lab5_Methods.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\bin\Debug\net8.0\Lab5_Methods.dll
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\bin\Debug\net8.0\Lab5_Methods.pdb
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\obj\Debug\net8.0\Lab5_Methods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\obj\Debug\net8.0\Lab5_Methods.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\obj\Debug\net8.0\Lab5_Methods.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\obj\Debug\net8.0\Lab5_Methods.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\obj\Debug\net8.0\Lab5_Methods.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\obj\Debug\net8.0\Lab5_Methods.dll
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\obj\Debug\net8.0\refint\Lab5_Methods.dll
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\obj\Debug\net8.0\Lab5_Methods.pdb
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\obj\Debug\net8.0\Lab5_Methods.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab5_Methods\obj\Debug\net8.0\ref\Lab5_Methods.dll
