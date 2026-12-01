@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\bin\Debug\net8.0\Lab4_Arrays.exe
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\bin\Debug\net8.0\Lab4_Arrays.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\bin\Debug\net8.0\Lab4_Arrays.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\bin\Debug\net8.0\Lab4_Arrays.dll
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\bin\Debug\net8.0\Lab4_Arrays.pdb
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\obj\Debug\net8.0\Lab4_Arrays.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\obj\Debug\net8.0\Lab4_Arrays.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\obj\Debug\net8.0\Lab4_Arrays.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\obj\Debug\net8.0\Lab4_Arrays.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\obj\Debug\net8.0\Lab4_Arrays.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\obj\Debug\net8.0\Lab4_Arrays.dll
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\obj\Debug\net8.0\refint\Lab4_Arrays.dll
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\obj\Debug\net8.0\Lab4_Arrays.pdb
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\obj\Debug\net8.0\Lab4_Arrays.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab4_Arrays\obj\Debug\net8.0\ref\Lab4_Arrays.dll
