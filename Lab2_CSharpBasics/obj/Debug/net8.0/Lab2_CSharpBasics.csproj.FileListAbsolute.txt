@@ -1,0 +1,14 @@
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\bin\Debug\net8.0\Lab2_CSharpBasics.exe
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\bin\Debug\net8.0\Lab2_CSharpBasics.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\bin\Debug\net8.0\Lab2_CSharpBasics.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\bin\Debug\net8.0\Lab2_CSharpBasics.dll
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\bin\Debug\net8.0\Lab2_CSharpBasics.pdb
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\obj\Debug\net8.0\Lab2_CSharpBasics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\obj\Debug\net8.0\Lab2_CSharpBasics.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\obj\Debug\net8.0\Lab2_CSharpBasics.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\obj\Debug\net8.0\Lab2_CSharpBasics.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\obj\Debug\net8.0\Lab2_CSharpBasics.dll
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\obj\Debug\net8.0\refint\Lab2_CSharpBasics.dll
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\obj\Debug\net8.0\Lab2_CSharpBasics.pdb
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\obj\Debug\net8.0\Lab2_CSharpBasics.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab2_CSharpBasics\obj\Debug\net8.0\ref\Lab2_CSharpBasics.dll
