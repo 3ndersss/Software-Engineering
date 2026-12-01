@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\bin\Debug\net8.0\Lab3_ControlFlow.exe
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\bin\Debug\net8.0\Lab3_ControlFlow.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\bin\Debug\net8.0\Lab3_ControlFlow.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\bin\Debug\net8.0\Lab3_ControlFlow.dll
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\bin\Debug\net8.0\Lab3_ControlFlow.pdb
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\obj\Debug\net8.0\Lab3_ControlFlow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\obj\Debug\net8.0\Lab3_ControlFlow.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\obj\Debug\net8.0\Lab3_ControlFlow.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\obj\Debug\net8.0\Lab3_ControlFlow.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\obj\Debug\net8.0\Lab3_ControlFlow.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\obj\Debug\net8.0\Lab3_ControlFlow.dll
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\obj\Debug\net8.0\refint\Lab3_ControlFlow.dll
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\obj\Debug\net8.0\Lab3_ControlFlow.pdb
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\obj\Debug\net8.0\Lab3_ControlFlow.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab3_ControlFlow\obj\Debug\net8.0\ref\Lab3_ControlFlow.dll
