@@ -1,0 +1,82 @@
+=== Factory Method Pattern ===
+
+=== Spawn Goblin ===
+Enemy spawned: Goblin
+Goblin attacks! Damage: 15
+
+=== Spawn Troll ===
+Enemy spawned: Troll
+Troll smashes! Damage: 40
+
+=== Factory Extension ===
+New enemy factory registered.
+Enemy spawned: Orc
+Orc swings an axe! Damage: 30
+
+=== Multiple Enemies ===
+Enemy spawned: Goblin
+Goblin attacks! Damage: 15
+Enemy spawned: Troll
+Troll smashes! Damage: 40
+Enemy spawned: Orc
+Orc swings an axe! Damage: 30
+
+=== Unknown Enemy Test ===
+Error handled: Unknown enemy: Dragon
+
+=== Weapon Factory ===
+Weapon: Sword
+Range: 2 meters
+Effect: Melee attack
+Swing sword! Damage: 35
+
+Weapon: Bow
+Range: 30 meters
+Effect: Ranged attack
+Shoot arrow! Damage: 25
+
+Weapon: Magic Ball
+Range: 20 meters
+Effect: Magic explosion
+Cast magic ball! Damage: 50
+
+
+=== Interactive Weapon Selection ===
+
+1 - Sword
+2 - Bow
+3 - Magic Ball
+0 - Exit
+Select weapon: 1
+Weapon: Sword
+Range: 2 meters
+Effect: Melee attack
+Swing sword! Damage: 35
+
+1 - Sword
+2 - Bow
+3 - Magic Ball
+0 - Exit
+Select weapon: 2
+Weapon: Bow
+Range: 30 meters
+Effect: Ranged attack
+Shoot arrow! Damage: 25
+
+1 - Sword
+2 - Bow
+3 - Magic Ball
+0 - Exit
+Select weapon: 3
+Weapon: Magic Ball
+Range: 20 meters
+Effect: Magic explosion
+Cast magic ball! Damage: 50
+
+1 - Sword
+2 - Bow
+3 - Magic Ball
+0 - Exit
+Select weapon: 0
+
+Factory demonstration completed.

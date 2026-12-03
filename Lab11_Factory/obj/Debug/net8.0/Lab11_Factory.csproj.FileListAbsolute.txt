@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\bin\Debug\net8.0\Lab11_Factory.exe
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\bin\Debug\net8.0\Lab11_Factory.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\bin\Debug\net8.0\Lab11_Factory.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\bin\Debug\net8.0\Lab11_Factory.dll
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\bin\Debug\net8.0\Lab11_Factory.pdb
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\obj\Debug\net8.0\Lab11_Factory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\obj\Debug\net8.0\Lab11_Factory.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\obj\Debug\net8.0\Lab11_Factory.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\obj\Debug\net8.0\Lab11_Factory.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\obj\Debug\net8.0\Lab11_Factory.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\obj\Debug\net8.0\Lab11_Factory.dll
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\obj\Debug\net8.0\refint\Lab11_Factory.dll
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\obj\Debug\net8.0\Lab11_Factory.pdb
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\obj\Debug\net8.0\Lab11_Factory.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab11_Factory\obj\Debug\net8.0\ref\Lab11_Factory.dll
