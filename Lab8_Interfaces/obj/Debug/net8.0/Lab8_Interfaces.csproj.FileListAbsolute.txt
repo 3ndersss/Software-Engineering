@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\bin\Debug\net8.0\Lab8_Interfaces.exe
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\bin\Debug\net8.0\Lab8_Interfaces.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\bin\Debug\net8.0\Lab8_Interfaces.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\bin\Debug\net8.0\Lab8_Interfaces.dll
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\bin\Debug\net8.0\Lab8_Interfaces.pdb
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\obj\Debug\net8.0\Lab8_Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\obj\Debug\net8.0\Lab8_Interfaces.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\obj\Debug\net8.0\Lab8_Interfaces.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\obj\Debug\net8.0\Lab8_Interfaces.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\obj\Debug\net8.0\Lab8_Interfaces.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\obj\Debug\net8.0\Lab8_Interfaces.dll
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\obj\Debug\net8.0\refint\Lab8_Interfaces.dll
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\obj\Debug\net8.0\Lab8_Interfaces.pdb
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\obj\Debug\net8.0\Lab8_Interfaces.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab8_Interfaces\obj\Debug\net8.0\ref\Lab8_Interfaces.dll

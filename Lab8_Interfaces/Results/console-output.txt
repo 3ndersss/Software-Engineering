@@ -1,0 +1,51 @@
+=== Interface Implementation ===
+Enemy took 25 damage!
+Player lost 15 HP!
+Boss took 50 damage!
+Boss enraged!
+
+=== Interface Polymorphism ===
+Player lost 30 HP!
+Enemy took 30 damage!
+Boss took 30 damage!
+Boss enraged!
+
+=== Abstract Class ===
+Weapon: Steel Sword
+Swing sword!
+Weapon: Longbow
+Shoot arrow!
+
+=== Weapon Polymorphism ===
+Weapon: Steel Sword
+Swing sword!
+Weapon: Longbow
+Shoot arrow!
+
+=== Multiple Interfaces ===
+Character is moving.
+Character attacks the enemy!
+
+=== Task 1: Interactable Objects ===
+Door opened!
+Chest opened! Treasure found.
+
+=== Task 2: Shape Areas ===
+Circle area: 78,54
+Rectangle area: 32,00
+
+=== Task 3: Shape Polymorphism ===
+Circle: 78,54
+Rectangle: 32,00
+Circle: 28,27
+Rectangle: 60,00
+
+=== Task 4: NPC Interaction ===
+Interaction with NPC started.
+NPC: Welcome, traveler!
+
+=== Interaction Polymorphism ===
+Door opened!
+Chest opened! Treasure found.
+Interaction with NPC started.
+NPC: Welcome, traveler!
