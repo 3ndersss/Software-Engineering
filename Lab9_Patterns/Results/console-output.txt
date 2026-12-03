@@ -1,0 +1,50 @@
+=== Singleton Pattern ===
+Same instance: True
+Coin collected: +10 points
+Enemy defeated: +50 points
+Current score: 60
+Current score: 60
+
+=== Direct Interaction ===
+[UI] Player picked up: Gold Coin
+[LOG] Player picked up: Gold Coin
+
+=== Observer Pattern ===
+[UI] Player picked up: Health Potion
+[LOG] Player picked up: Health Potion
+[UI] Player picked up: Magic Sword
+[LOG] Player picked up: Magic Sword
+
+=== Unsubscribe Test ===
+UI unsubscribed.
+[LOG] Player picked up: Shield
+
+=== Observer Re-subscribe ===
+[LOG] Player picked up: Treasure Chest
+[UI] Player picked up: Treasure Chest
+
+=== Task 1: AudioManager Singleton ===
+Same instance: True
+Playing: Main Theme
+Volume: 75%
+Current track: Main Theme
+Current volume: 75%
+
+=== Task 2: Achievement Observer ===
+[UI] Achievement unlocked: First Victory
+[LOG] New achievement: First Victory
+[UI] Achievement unlocked: Treasure Hunter
+[LOG] New achievement: Treasure Hunter
+[UI] Achievement unlocked: Level 10
+[LOG] New achievement: Level 10
+
+=== Duplicate Achievement Test ===
+Achievement already unlocked: First Victory
+
+=== Unsubscribe Test ===
+[LOG] New achievement: Master Warrior
+
+=== Task 3: Useful Design Patterns ===
+Singleton: centralized game management.
+Observer: event notifications and UI updates.
+Factory: creation of enemies and game objects.

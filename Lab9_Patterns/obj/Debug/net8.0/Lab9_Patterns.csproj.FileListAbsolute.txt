@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\bin\Debug\net8.0\Lab9_Patterns.exe
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\bin\Debug\net8.0\Lab9_Patterns.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\bin\Debug\net8.0\Lab9_Patterns.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\bin\Debug\net8.0\Lab9_Patterns.dll
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\bin\Debug\net8.0\Lab9_Patterns.pdb
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\obj\Debug\net8.0\Lab9_Patterns.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\obj\Debug\net8.0\Lab9_Patterns.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\obj\Debug\net8.0\Lab9_Patterns.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\obj\Debug\net8.0\Lab9_Patterns.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\obj\Debug\net8.0\Lab9_Patterns.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\obj\Debug\net8.0\Lab9_Patterns.dll
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\obj\Debug\net8.0\refint\Lab9_Patterns.dll
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\obj\Debug\net8.0\Lab9_Patterns.pdb
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\obj\Debug\net8.0\Lab9_Patterns.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab9_Patterns\obj\Debug\net8.0\ref\Lab9_Patterns.dll
