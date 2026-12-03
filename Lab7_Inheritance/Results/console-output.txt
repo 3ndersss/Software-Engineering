@@ -1,0 +1,63 @@
+=== Warrior Object ===
+Name: Arthur, Health: 150
+Strength: 40
+Arthur attacks! Strength: 40
+
+=== Mage Object ===
+Name: Merlin, Health: 80
+Mana: 120
+Merlin casts a spell! Mana: 120
+
+=== Base Class Reference ===
+Arthur attacks! Strength: 40
+
+=== Polymorphism ===
+Arthur attacks! Strength: 40
+Merlin casts a spell! Mana: 120
+
+=== Additional Task: Healer ===
+Name: Luna, Health: 100
+Healing power: 35
+Luna: Healing ally... Power: 35
+
+=== All Characters ===
+Name: Arthur, Health: 150
+Strength: 40
+Arthur attacks! Strength: 40
+
+Name: Merlin, Health: 80
+Mana: 120
+Merlin casts a spell! Mana: 120
+
+Name: Luna, Health: 100
+Healing power: 35
+Luna: Healing ally... Power: 35
+
+
+=== Task 1: Vehicle Objects ===
+BMW starts moving.
+Car BMW drives on the road.
+Engine power: 250 HP
+
+Giant starts moving.
+Bicycle Giant moves using pedals.
+Number of gears: 21
+
+=== Task 2: Vehicle Polymorphism ===
+BMW starts moving.
+Car BMW drives on the road.
+Engine power: 250 HP
+
+Giant starts moving.
+Bicycle Giant moves using pedals.
+Number of gears: 21
+
+Audi starts moving.
+Car Audi drives on the road.
+Engine power: 190 HP
+
+Trek starts moving.
+Bicycle Trek moves using pedals.
+Number of gears: 24
+
+Total vehicles: 4

@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\obj\Debug\net8.0\Lab7_Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\bin\Debug\net8.0\Lab7_Inheritance.exe
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\bin\Debug\net8.0\Lab7_Inheritance.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\bin\Debug\net8.0\Lab7_Inheritance.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\bin\Debug\net8.0\Lab7_Inheritance.dll
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\bin\Debug\net8.0\Lab7_Inheritance.pdb
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\obj\Debug\net8.0\Lab7_Inheritance.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\obj\Debug\net8.0\Lab7_Inheritance.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\obj\Debug\net8.0\Lab7_Inheritance.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\obj\Debug\net8.0\Lab7_Inheritance.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\obj\Debug\net8.0\Lab7_Inheritance.dll
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\obj\Debug\net8.0\refint\Lab7_Inheritance.dll
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\obj\Debug\net8.0\Lab7_Inheritance.pdb
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\obj\Debug\net8.0\Lab7_Inheritance.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab7_Inheritance\obj\Debug\net8.0\ref\Lab7_Inheritance.dll
