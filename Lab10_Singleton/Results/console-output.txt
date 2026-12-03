@@ -1,0 +1,65 @@
+Витяг з наданих скріншотів консолі (не повний журнал).
+
+=== First Scene ===
+Loading scene: Level_1
+GameManager is available.
+Saved score: 0
+[UI] Add score button pressed.
+Score added: +10
+[UI] Add score button pressed.
+Score added: +10
+[UI] Bonus button pressed.
+Score added: +50
+[UI] Show score button pressed.
+Current score: 70
+
+=== Scene Reload ===
+Loading scene: Level_1
+GameManager is available.
+Saved score: 70
+Same GameManager after reload: True
+[UI] Show score button pressed.
+Current score: 70
+
+=== Second Scene ===
+Loading scene: Level_2
+GameManager is available.
+Saved score: 70
+[UI] Add score button pressed.
+Score added: +10
+[UI] Show score button pressed.
+Current score: 80
+
+[... частина журналу не надана ...]
+
+=== Save Settings ===
+Settings saved successfully.
+
+=== Temporary Changes ===
+Volume: 20%
+Graphics: Low
+Fullscreen: False
+
+=== Load Saved Settings ===
+Settings loaded successfully.
+Volume: 65%
+Graphics: High
+Fullscreen: True
+
+=== Apply Audio Settings ===
+Music volume: 65%
+Current track: Background Theme
+Volume: 65%
+Is playing: True
+
+=== Singleton Managers ===
+GameManager: Active
+AudioManager: Active
+SettingsManager: Active
+
+Повторний запуск: dotnet run -- --load-settings
+[SettingsManager] Instance created.
+Settings loaded successfully.
+Volume: 65%
+Graphics: High
+Fullscreen: True

@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\obj\Debug\net8.0\Lab10_Singleton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\obj\Debug\net8.0\Lab10_Singleton.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\obj\Debug\net8.0\Lab10_Singleton.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\obj\Debug\net8.0\Lab10_Singleton.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\obj\Debug\net8.0\Lab10_Singleton.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\bin\Debug\net8.0\Lab10_Singleton.exe
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\bin\Debug\net8.0\Lab10_Singleton.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\bin\Debug\net8.0\Lab10_Singleton.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\bin\Debug\net8.0\Lab10_Singleton.dll
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\bin\Debug\net8.0\Lab10_Singleton.pdb
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\obj\Debug\net8.0\Lab10_Singleton.dll
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\obj\Debug\net8.0\refint\Lab10_Singleton.dll
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\obj\Debug\net8.0\Lab10_Singleton.pdb
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\obj\Debug\net8.0\Lab10_Singleton.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab10_Singleton\obj\Debug\net8.0\ref\Lab10_Singleton.dll
