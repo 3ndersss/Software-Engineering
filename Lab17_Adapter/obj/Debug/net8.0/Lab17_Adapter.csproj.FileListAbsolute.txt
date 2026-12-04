@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\bin\Debug\net8.0\Lab17_Adapter.exe
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\bin\Debug\net8.0\Lab17_Adapter.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\bin\Debug\net8.0\Lab17_Adapter.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\bin\Debug\net8.0\Lab17_Adapter.dll
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\bin\Debug\net8.0\Lab17_Adapter.pdb
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\obj\Debug\net8.0\Lab17_Adapter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\obj\Debug\net8.0\Lab17_Adapter.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\obj\Debug\net8.0\Lab17_Adapter.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\obj\Debug\net8.0\Lab17_Adapter.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\obj\Debug\net8.0\Lab17_Adapter.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\obj\Debug\net8.0\Lab17_Adapter.dll
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\obj\Debug\net8.0\refint\Lab17_Adapter.dll
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\obj\Debug\net8.0\Lab17_Adapter.pdb
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\obj\Debug\net8.0\Lab17_Adapter.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab17_Adapter\obj\Debug\net8.0\ref\Lab17_Adapter.dll

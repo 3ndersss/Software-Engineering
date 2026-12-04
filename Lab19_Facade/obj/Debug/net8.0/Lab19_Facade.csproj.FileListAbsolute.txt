@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\bin\Debug\net8.0\Lab19_Facade.exe
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\bin\Debug\net8.0\Lab19_Facade.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\bin\Debug\net8.0\Lab19_Facade.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\bin\Debug\net8.0\Lab19_Facade.dll
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\bin\Debug\net8.0\Lab19_Facade.pdb
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\obj\Debug\net8.0\Lab19_Facade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\obj\Debug\net8.0\Lab19_Facade.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\obj\Debug\net8.0\Lab19_Facade.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\obj\Debug\net8.0\Lab19_Facade.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\obj\Debug\net8.0\Lab19_Facade.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\obj\Debug\net8.0\Lab19_Facade.dll
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\obj\Debug\net8.0\refint\Lab19_Facade.dll
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\obj\Debug\net8.0\Lab19_Facade.pdb
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\obj\Debug\net8.0\Lab19_Facade.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab19_Facade\obj\Debug\net8.0\ref\Lab19_Facade.dll

@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\bin\Debug\net8.0\Lab16_Decorator.exe
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\bin\Debug\net8.0\Lab16_Decorator.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\bin\Debug\net8.0\Lab16_Decorator.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\bin\Debug\net8.0\Lab16_Decorator.dll
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\bin\Debug\net8.0\Lab16_Decorator.pdb
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\obj\Debug\net8.0\Lab16_Decorator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\obj\Debug\net8.0\Lab16_Decorator.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\obj\Debug\net8.0\Lab16_Decorator.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\obj\Debug\net8.0\Lab16_Decorator.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\obj\Debug\net8.0\Lab16_Decorator.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\obj\Debug\net8.0\Lab16_Decorator.dll
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\obj\Debug\net8.0\refint\Lab16_Decorator.dll
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\obj\Debug\net8.0\Lab16_Decorator.pdb
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\obj\Debug\net8.0\Lab16_Decorator.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab16_Decorator\obj\Debug\net8.0\ref\Lab16_Decorator.dll

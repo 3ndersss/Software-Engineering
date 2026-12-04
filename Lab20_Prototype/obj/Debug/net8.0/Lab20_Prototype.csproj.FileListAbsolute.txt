@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\bin\Debug\net8.0\Lab20_Prototype.exe
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\bin\Debug\net8.0\Lab20_Prototype.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\bin\Debug\net8.0\Lab20_Prototype.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\bin\Debug\net8.0\Lab20_Prototype.dll
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\bin\Debug\net8.0\Lab20_Prototype.pdb
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\obj\Debug\net8.0\Lab20_Prototype.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\obj\Debug\net8.0\Lab20_Prototype.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\obj\Debug\net8.0\Lab20_Prototype.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\obj\Debug\net8.0\Lab20_Prototype.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\obj\Debug\net8.0\Lab20_Prototype.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\obj\Debug\net8.0\Lab20_Prototype.dll
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\obj\Debug\net8.0\refint\Lab20_Prototype.dll
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\obj\Debug\net8.0\Lab20_Prototype.pdb
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\obj\Debug\net8.0\Lab20_Prototype.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab20_Prototype\obj\Debug\net8.0\ref\Lab20_Prototype.dll

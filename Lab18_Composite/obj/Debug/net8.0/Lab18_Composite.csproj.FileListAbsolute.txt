@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\bin\Debug\net8.0\Lab18_Composite.exe
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\bin\Debug\net8.0\Lab18_Composite.deps.json
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\bin\Debug\net8.0\Lab18_Composite.runtimeconfig.json
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\bin\Debug\net8.0\Lab18_Composite.dll
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\bin\Debug\net8.0\Lab18_Composite.pdb
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\obj\Debug\net8.0\Lab18_Composite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\obj\Debug\net8.0\Lab18_Composite.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\obj\Debug\net8.0\Lab18_Composite.AssemblyInfo.cs
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\obj\Debug\net8.0\Lab18_Composite.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\obj\Debug\net8.0\Lab18_Composite.sourcelink.json
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\obj\Debug\net8.0\Lab18_Composite.dll
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\obj\Debug\net8.0\refint\Lab18_Composite.dll
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\obj\Debug\net8.0\Lab18_Composite.pdb
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\obj\Debug\net8.0\Lab18_Composite.genruntimeconfig.cache
+C:\Users\Lenovo\Software-Engineering\Lab18_Composite\obj\Debug\net8.0\ref\Lab18_Composite.dll
